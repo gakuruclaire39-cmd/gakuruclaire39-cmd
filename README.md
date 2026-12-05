@@ -6,8 +6,8 @@ I build full-stack web apps with React, Node.js, Express and MongoDB.
 
 ## My Portfolio
 
-### Live Demo - Week 3 Project
-**[View Live Demo - Week 3](https://gakuruclaire39-cmd.github.io/iyf-s12-week-03-gakuruclaire39-cmd?)
+### Live Demo 
+[My portfolio](https://gakuruclaire39-cmd.github.io/iyf-s12-week-03-gakuruclaire39-cmd?)
 
 
 ## Skills - Week 1 to 12
